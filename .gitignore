@@ -1,0 +1,13 @@
+target/
+**/*.rs.bk
+Cargo.lock
+.DS_Store
+.idea/
+*.swp
+*.pdb
+*.obj
+*.exe
+.build/
+.swiftpm/
+xcuserdata/
+DerivedData/
